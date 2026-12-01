@@ -1,26 +1,27 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:villanuevajandre_mobprog/widgets/notification.dart';
- 
+import 'package:villanuevajandre_mobprog/widgets/custom_info.dart';
+
 class NotificationScreen extends StatefulWidget {
   const NotificationScreen({super.key});
- 
+
   @override
-  State<NotificationScreen> createState() =>
-      _NotificationScreenState();
+  State<NotificationScreen> createState() => _NotificationScreenState();
 }
- 
+
 class _NotificationScreenState extends State<NotificationScreen> {
   final List<Map<String, String>> notifications = [
     {
       'name': 'Vinthor Magtanggol',
       'post': 'Kidlat. #BawalBastos',
       'description': 'Posted an image in the newsfeed.',
+      'imagePath': 'assets/images/totoygold.jpg',
     },
     {
       'name': 'Sample Name 2',
       'post': 'Sample Post 2',
       'description': 'Sample description 2',
+      'imagePath': '',
     },
     {
       'name': 'Sample Name 3',
@@ -63,7 +64,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
       'description': 'Sample description 10',
     },
   ];
- 
+
   @override
   Widget build(BuildContext context) {
     return Container(
@@ -73,13 +74,14 @@ class _NotificationScreenState extends State<NotificationScreen> {
         itemCount: notifications.length,
         itemBuilder: (context, index) {
           final notification = notifications[index];
- 
+
           return Column(
             children: [
-              NotificationWidget(
+              CustomInfo(
                 name: notification['name']!,
                 post: notification['post']!,
                 description: notification['description']!,
+                imagePath: notification['imagePath'],
               ),
               const Divider(),
             ],
@@ -89,4 +91,3 @@ class _NotificationScreenState extends State<NotificationScreen> {
     );
   }
 }
- 
