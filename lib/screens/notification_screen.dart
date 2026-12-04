@@ -15,13 +15,13 @@ class _NotificationScreenState extends State<NotificationScreen> {
       'name': 'Vinthor Magtanggol',
       'post': 'Kidlat. #BawalBastos',
       'description': 'Posted an image in the newsfeed.',
-      'imagePath': 'assets/images/totoygold.jpg',
+      'imagePath': 'assets/images/vinthor.jpg',
     },
     {
-      'name': 'Sample Name 2',
-      'post': 'Sample Post 2',
-      'description': 'Sample description 2',
-      'imagePath': '',
+      'name': 'Ica Gibbs',
+      'post': 'KILIG SOMUCH ALDEN <3 YAYADUB! #ALDUBNATIONS',
+      'description': 'Posted a new post.',
+      'imagePath': 'assets/images/alden.jpg',
     },
     {
       'name': 'Sample Name 3',
@@ -77,11 +77,12 @@ class _NotificationScreenState extends State<NotificationScreen> {
 
           return Column(
             children: [
-              CustomInfo(
+              NotificationItem(
                 name: notification['name']!,
                 post: notification['post']!,
                 description: notification['description']!,
                 imagePath: notification['imagePath'],
+                icon: Icons.person,
               ),
               const Divider(),
             ],

@@ -212,23 +212,20 @@ class _ProfileScreenState extends State<ProfileScreen> {
   Widget _about() {
     return Column(
       children: [
-        CustomInfo(
+        NotificationItem(
           name: 'Works',
           post: 'Krusty Crab',
           description: 'Employee of the Month',
-          imagePath: 'assets/images/pfp.jpg',
         ),
-        CustomInfo(
+        NotificationItem(
           name: 'Education',
           post: 'National University Manila',
           description: 'Student of BSIT',
-          imagePath: 'assets/images/pfp.jpg',
         ),
-        CustomInfo(
+        NotificationItem(
           name: 'Hobbies',
           post: 'Netflix n Chill',
           description: '',
-          imagePath: 'assets/images/pfp.jpg',
         ),
       ],
     );

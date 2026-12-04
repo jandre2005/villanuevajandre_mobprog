@@ -21,7 +21,7 @@ class NewsfeedScreen extends StatelessWidget {
           date: 'December 1, 2023',
           numOfLikes: 3000,
           hasImage: true,
-          avatarPath: 'assets/images/totoygold.jpg',
+          avatarPath: 'assets/images/vinthor.jpg',
           postImagePath: 'assets/images/vinthor.jpg',
         ),
         PostCard(
